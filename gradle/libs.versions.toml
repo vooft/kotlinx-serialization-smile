@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.5.0"
 kotest = "6.2.7"
-kotlinx-benchmark = "0.5.0"
+kotlinx-benchmark = "0.6.0"
 jackson = "3.3.0"
 
 [libraries]
